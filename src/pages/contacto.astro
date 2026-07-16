@@ -1,0 +1,119 @@
+---
+import MainLayout from "../layouts/MainLayout.astro";
+
+import Navbar from "../components/Navbar.astro";
+import Footer from "../components/Footer.astro";
+import WhatsAppButton from "../components/WhatsAppButton.astro";
+
+import "../styles/contact.css";
+---
+
+<MainLayout title="Contacto | Let's Talk English School">
+
+  <Navbar />
+
+  <section class="contact-hero">
+
+    <div class="container">
+
+      <h1>Contacta con Nosotros</h1>
+
+      <p>
+        ¿Quieres aprender inglés o reservar una clase gratuita?
+        Estaremos encantados de ayudarte.
+      </p>
+
+    </div>
+
+  </section>
+
+  <section class="contact-section">
+
+    <div class="container contact-grid">
+
+      <div class="contact-card">
+
+        <h2>Información de Contacto</h2>
+
+        <div class="contact-item">
+          <h3>📍 Dirección</h3>
+          <p>Calle Cullera, 4 – Bajo</p>
+          <p>46730 Grao de Gandia (Valencia)</p>
+        </div>
+
+        <div class="contact-item">
+          <h3>📞 Teléfono</h3>
+          <p>
+            <a href="tel:+34663545933">
+              663 545 933
+            </a>
+          </p>
+        </div>
+
+        <div class="contact-item">
+          <h3>✉ Email</h3>
+          <p>
+            <a href="mailto:info@ltes.es">
+              info@ltes.es
+            </a>
+          </p>
+        </div>
+
+        <div class="contact-item">
+          <h3>🕒 Horario</h3>
+          <p>Lunes – Viernes</p>
+          <p>10:00 – 13:00</p>
+          <p>16:00 – 20:00</p>
+        </div>
+
+      </div>
+
+      <div class="contact-card">
+
+        <h2>Reserva una Clase Gratuita</h2>
+
+        <form>
+
+          <input
+            type="text"
+            placeholder="Nombre"
+            required
+          />
+
+          <input
+            type="email"
+            placeholder="Correo electrónico"
+            required
+          />
+
+          <input
+            type="tel"
+            placeholder="Teléfono"
+          />
+
+          <textarea
+            rows="6"
+            placeholder="¿Cómo podemos ayudarte?"
+          ></textarea>
+
+          <button
+            class="btn-primary"
+            type="submit">
+
+            Enviar
+
+          </button>
+
+        </form>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <WhatsAppButton />
+
+  <Footer />
+
+</MainLayout>

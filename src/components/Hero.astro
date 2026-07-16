@@ -1,5 +1,8 @@
 ---
 import "../styles/hero.css";
+import "../styles/hero-slider.css";
+
+import HeroSlider from "./HeroSlider.astro";
 ---
 
 <section class="hero">
@@ -39,9 +42,7 @@ import "../styles/hero.css";
       <div class="hero-features">
 
         <div>👧 Desde los 4 años</div>
-
         <div>🎓 Preparación Cambridge</div>
-
         <div>❤️ Grupos reducidos</div>
 
       </div>
@@ -50,10 +51,7 @@ import "../styles/hero.css";
 
     <div class="hero-image">
 
-      <img
-        src="/images/wow-kids.jpg"
-        alt="Alumnos aprendiendo inglés en Let's Talk English School"
-      />
+      <HeroSlider />
 
     </div>
 
