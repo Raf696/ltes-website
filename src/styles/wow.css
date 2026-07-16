@@ -1,0 +1,58 @@
+.wow{
+    padding:100px 0;
+    background:#F8FAFC;
+}
+
+.wow-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:60px;
+    align-items:center;
+}
+
+.wow-image img{
+    width:100%;
+    border-radius:25px;
+    box-shadow:0 20px 50px rgba(0,0,0,.12);
+}
+
+.section-tag{
+    display:inline-block;
+    background:#D61F2A;
+    color:white;
+    padding:8px 16px;
+    border-radius:50px;
+    font-weight:600;
+    margin-bottom:20px;
+}
+
+.wow h2{
+    font-size:2.6rem;
+    color:#2F2E83;
+    margin-bottom:20px;
+}
+
+.wow p{
+    color:#64748B;
+    line-height:1.8;
+    margin-bottom:25px;
+}
+
+.wow ul{
+    list-style:none;
+    padding:0;
+    margin-bottom:30px;
+}
+
+.wow li{
+    margin-bottom:12px;
+    font-weight:600;
+}
+
+@media(max-width:900px){
+
+.wow-grid{
+grid-template-columns:1fr;
+}
+
+}

@@ -1,0 +1,68 @@
+.cambridge{
+    padding:100px 0;
+    background:white;
+    text-align:center;
+}
+
+.cambridge h2{
+    font-size:2.7rem;
+    color:#2F2E83;
+    margin:20px 0;
+}
+
+.cambridge-intro{
+    max-width:750px;
+    margin:0 auto 60px;
+    color:#64748B;
+    line-height:1.8;
+}
+
+.pathway{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+.step{
+    width:200px;
+}
+
+.circle{
+    width:110px;
+    height:110px;
+    background:#EEF2FF;
+    border-radius:50%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:48px;
+    margin:0 auto 20px;
+}
+
+.step h3{
+    color:#2F2E83;
+    margin-bottom:10px;
+}
+
+.step p{
+    color:#64748B;
+}
+
+.arrow{
+    font-size:40px;
+    color:#D61F2A;
+}
+
+@media(max-width:900px){
+
+.pathway{
+    flex-direction:column;
+}
+
+.arrow{
+    transform:rotate(90deg);
+}
+
+}
