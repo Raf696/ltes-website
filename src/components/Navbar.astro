@@ -3,23 +3,39 @@ import "../styles/navbar.css";
 ---
 
 <nav class="navbar">
+
   <div class="container">
 
     <a href="/" class="logo">
-      <img src="/images/logo.png" alt="LTES Logo" />
+      <img src="/images/logo.png" alt="Let's Talk English School Logo" />
     </a>
 
+    <input type="checkbox" id="menu-toggle" class="menu-toggle" />
+
+    <label for="menu-toggle" class="hamburger">
+      ☰
+    </label>
+
     <ul class="menu">
+
       <li><a href="/">Inicio</a></li>
       <li><a href="/cursos">Cursos</a></li>
       <li><a href="/cambridge">Cambridge</a></li>
       <li><a href="/nosotros">Nosotros</a></li>
       <li><a href="/contacto">Contacto</a></li>
+
+      <li class="mobile-cta">
+        <a href="/contacto" class="cta">
+          Reserva una clase
+        </a>
+      </li>
+
     </ul>
 
-    <a href="/contacto" class="cta">
+    <a href="/contacto" class="cta desktop-cta">
       Reserva una clase
     </a>
 
   </div>
+
 </nav>
